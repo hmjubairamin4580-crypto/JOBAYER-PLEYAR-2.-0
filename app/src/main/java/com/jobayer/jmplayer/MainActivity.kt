@@ -17,7 +17,7 @@ import android.widget.Toast
 import android.graphics.Typeface
 import androidx.activity.result.contract.ActivityResultContracts
 
-class MainActivity : Activity() {
+class MainActivity : ComponentActivity() {
     private val bg = Color.rgb(9, 14, 27)
     private val panel = Color.rgb(20, 30, 49)
     private val cyan = Color.rgb(20, 211, 226)
